@@ -1,0 +1,1 @@
+# Oman-Malek-Artificial-Intel-Resource-Portfolio
