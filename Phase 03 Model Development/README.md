@@ -98,6 +98,7 @@ This phase demonstrates model selection, time-series validation, hyperparameter 
 - eda_v7-1.ipynb — exploratory analysis, validation, tuning and interpretability notebook.
 - Design_Document_v2.2c-1.pdf — architecture, components, robustness and design decisions.
 - Phase_03_Presentation_12_Slides-1.pdf — model development and reported test results.
+- Current folder
 
 ## Limitations and Next Steps
 
